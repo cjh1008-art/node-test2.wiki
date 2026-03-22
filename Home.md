@@ -102,8 +102,7 @@ claude, 1인칭으로 표현해 가장 재밌다고 느꼈다.
 
 # 멀티 모달(이미지 분석)
 
-![alt](https://github.com/cjh1008-art/node-test2/issues/1#issue-4115402869)
-
+![Image](https://github.com/user-attachments/assets/7d96ead8-752a-403d-9cde-ea16baf093d6)
 
 
 
