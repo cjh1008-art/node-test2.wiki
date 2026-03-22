@@ -105,5 +105,3 @@ claude, 1인칭으로 표현해 가장 재밌다고 느꼈다.
 ![Image](https://github.com/user-attachments/assets/7d96ead8-752a-403d-9cde-ea16baf093d6)
 
 
-
-
