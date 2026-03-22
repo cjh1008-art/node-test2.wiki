@@ -101,19 +101,12 @@ gpt, 지금 나의 생활과 가장 유사한 이야기를 해준 거 같아서�
 claude, 1인칭으로 표현해 가장 재밌다고 느꼈다.
 
 # 멀티 모달(이미지 분석)
-<img width="1000" height="562" alt="image" src="https://github.com/user-attachments/assets/dd37a595-1aaf-40e7-a442-23cce7dd7686" />
 
-이 이미지는 대형 축구 경기장의 모습으로, 경기 시작 전 공식 행사가 진행되는 장면입니다. 중앙에 별 모양의 로고가 펼쳐져 있는데, 이는 UEFA Champions League의 상징적인 스타볼(Starball)입니다.
 
-양 팀 선수들이 경기장 중앙에 도열해 있고, 심판진도 함께 서 있는 걸 보면 경기 시작 직전 국가 또는 대회 공식 음악이 연주되는 순간으로 보입니다. 관중석은 파란색과 흰색으로 물든 카드섹션(응원 연출)으로 가득 차 있어 매우 열정적인 분위기를 느낄 수 있습니다.
 
-전체적으로 보면:
+![qfqsVB-Ps2eNxH5FgucLBUPESUNEe4JxYOn940EQIz4Y71mLSgDRlXP6sNPv9YmLHbMeByLN4PF0fV1G5B_ipg](https://github.com/user-attachments/assets/6b3212e8-d9d9-4e67-9cc8-c0c5427b45df)
 
-* 세계적인 클럽 대항전 경기
-* 수만 명 관중이 가득 찬 대형 스타디움
-* 경기 전 의식(anthem ceremony) 진행 중
 
-즉, 굉장히 중요한 빅매치 직전의 긴장감 넘치는 순간을 담은 사진입니다 ⚽
 
-궁금하면 이 경기나 팀에 대해서도 더 설명해줄게!
+
 
